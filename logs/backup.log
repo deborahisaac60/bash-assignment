@@ -1,0 +1,5 @@
+[2026-04-01 23:25:03] ERROR: No directory provided
+[2026-04-01 23:27:31] Backup created: backup_20260401_232731.tar.gz (of directory: scripts)
+[2026-04-01 23:27:31] Cleanup: Kept only last 5 backups
+[2026-04-01 23:52:37] Backup created: backup_20260401_235237.tar.gz (of directory: .)
+[2026-04-01 23:52:37] Cleanup: Kept only last 5 backups
